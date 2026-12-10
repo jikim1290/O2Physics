@@ -647,7 +647,7 @@ struct JEPFlowAnalysis {
     if (std::abs(RecoDecay::constrainAngle(leadingPhi - subleadingPhi, 0) - constants::math::PI) > cfgTwoLPAngle) {
       return;
     }
- 
+
     if (std::abs(leadingEta + subleadingEta) > cfgEtaBalancing) {
       return;
     }
